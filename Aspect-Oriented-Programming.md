@@ -71,6 +71,9 @@ Linking aspects with Objects
 
 ## AOP Advice Types
 
+### @PointCut
+This defines a pointcut expression
+
 ### @Before
 These advises executes before the execution of join point methods 
 
@@ -87,6 +90,9 @@ After returning advice runs when a matched method execution returns normally. It
 
 ## Complete doc of Point Cut ( criteria )can be found here 
 http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html
+
+### @Before("args(name)")
+This can work as validator function.
 
 
 ## How to add AOP to current Project ?
