@@ -49,7 +49,7 @@ This class that will be used cross-cutting to many business classes. This can be
 ## Jargon Alert
 
 ### Aspect
-Classes of Cross-cutting concerns such as transaction management etc.
+Classes of Cross-cutting concerns such as transaction management etc. Aspect is a class where advice & pointcut is mentioned.
 
 ### Join Point
 Specific point in the application such as method execution, exception handling etc.
