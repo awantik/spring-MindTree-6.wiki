@@ -1,5 +1,5 @@
 #Course
-* Spring DI
+* Spring DI  > Done
 * Spring MVC - Static Resources, Rendering templates, Images, Form Upload
 * Spring AOP - Custom Annotation
 * Spring MVC - File Upload/ Download
