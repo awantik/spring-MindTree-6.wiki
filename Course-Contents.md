@@ -1,15 +1,16 @@
 #Course
-* Spring DI  > Done
+* Spring DI   _Done_
+* Spring AOP - Custom Annotation  _Done_
+* Spring JUnit _Done_
 * Spring MVC - Static Resources, Rendering templates, Images, Form Upload
-* Spring AOP - Custom Annotation
 * Spring MVC - File Upload/ Download
-* Spring JUnit,  Logging
+* Spring Boot
+* Spring Schedular, Batch
 * Spring Validation
+* Logging 
 * Spring REST, Interceptor
 * Spring WebSocket
 * Spring Hibernate-MVC Project
-* Spring Boot
-* Spring Schedular, Batch
 * Spring Transaction 
 * Spring Security - Password Hashing
 * Accessing Twitter feeds
