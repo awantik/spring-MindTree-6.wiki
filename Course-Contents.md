@@ -2,13 +2,13 @@
 * Spring DI   _Done_
 * Spring AOP - Custom Annotation  _Done_
 * Spring JUnit _Done_
-* Spring MVC - Static Resources, Rendering templates, Images, Form Upload
+* Spring MVC - Static Resources, Rendering templates, Images, Form Upload _Done_
 * Spring MVC - File Upload/ Download
 * Spring Boot
-* Spring Schedular, Batch
+* Spring Schedular, Batch, REST
 * Spring Validation
 * Logging 
-* Spring REST, Interceptor
+* Spring Interceptor
 * Spring WebSocket
 * Spring Hibernate-MVC Project
 * Spring Transaction 
