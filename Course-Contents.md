@@ -5,8 +5,8 @@
 * Spring MVC - Static Resources, Rendering templates, Images, Form Upload _Done_
 * Spring MVC - File Upload/ Download _Done_
 * Spring Hibernate-MVC Project _Done_
-* Spring Boot MVC
-* Spring Schedular, Batch, REST
+* Spring Boot MVC REST _Done_
+* Spring Schedular, Batch, 
 * Spring Validation
 * Logging 
 * Spring Interceptor
