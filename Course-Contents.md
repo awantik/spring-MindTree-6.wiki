@@ -3,14 +3,14 @@
 * Spring AOP - Custom Annotation  _Done_
 * Spring JUnit _Done_
 * Spring MVC - Static Resources, Rendering templates, Images, Form Upload _Done_
-* Spring MVC - File Upload/ Download
-* Spring Boot
+* Spring MVC - File Upload/ Download _Done_
+* Spring Hibernate-MVC Project _Done_
+* Spring Boot MVC
 * Spring Schedular, Batch, REST
 * Spring Validation
 * Logging 
 * Spring Interceptor
 * Spring WebSocket
-* Spring Hibernate-MVC Project
 * Spring Transaction 
 * Spring Security - Password Hashing
 * Accessing Twitter feeds
