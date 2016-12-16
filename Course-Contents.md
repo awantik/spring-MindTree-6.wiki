@@ -12,7 +12,7 @@
 * Spring Schedular _Done_  
 * Spring WebSocket _Done_
 * Spring Transaction _Done_
-* Spring Caching 
+* Spring Caching _Done_
 * Spring Validation
 * Logging 
 * Spring Interceptor
