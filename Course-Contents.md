@@ -13,12 +13,13 @@
 * Spring WebSocket _Done_
 * Spring Transaction _Done_
 * Spring Caching _Done_
+* Accessing Twitter feeds _Done_
 * Spring Validation
 * Logging 
 * Spring Interceptor
 * Spring Batch
 * Spring Security - Password Hashing
-* Accessing Twitter feeds
+
 * Spring JMS
 * Spring WebFlow
 * Spring Expressions
