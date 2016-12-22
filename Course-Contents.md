@@ -10,7 +10,7 @@
 * Spring Schedular, Batch _Done_
 * Spring WebSocket _Done_
 * Spring REST _Done_
-* Accessing Twitter feeds 
+* Accessing Twitter feeds _Done_
 * Spring Transaction _Done_
 * Logging 
 * Spring Security _Done_
