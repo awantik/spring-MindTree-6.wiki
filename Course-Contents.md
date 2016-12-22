@@ -13,13 +13,13 @@
 * Accessing Twitter feeds 
 * Spring Transaction _Done_
 * Logging 
-* Spring Security 
+* Spring Security _Done_
 * ---Additional Topics--
 * Spring Caching _Done_
 * Spring JPA 
 * Spring JMS 
 * Spring Validation 
-* Spring Security Password in Database 
+* Spring Security Password in Database  _Done_
 * Interceptor
 * Spring WebFlow
 * Spring Expressions
